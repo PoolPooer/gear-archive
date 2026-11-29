@@ -770,8 +770,9 @@ const gear = [
       "Weight": "5 lb 9 oz"
     },
     "currentSpec": {
-      "Pickups": "Original Gibson pickups",
-      "Electronics": "Original electronics",
+      "Pickups": "Lollar P-90 neck and bridge pickups",
+      "Electronics": "Four 500kΩ potentiometers and a 3-way toggle switch",
+      "Pickguard": "Replacement black scratchplate",
       "Bridge": "Vintage Leo Quan Badass bridge",
       "Original bridge": "Original Gibson wrap-around bridge retained",
       "Body": "Mahogany slab body",
@@ -820,6 +821,15 @@ const gear = [
       "sellerNotes": "Original listing described the guitar as lightweight, strong-output, and in particularly good condition for a 1964 Melody Maker."
     },
     "history": [
+      {
+        "date": "27 Nov 2026",
+        "type": "Modification",
+        "title": "Lollar P-90 conversion completed",
+        "description": "Installed two Lollar P-90 pickups, a replacement black scratchplate, four 500kΩ potentiometers and a 3-way toggle switch. Restrung with D’Addario NYXL 10s. Pickup and scratchplate expenditure is already included in the recorded modification total; additional component costs are not yet recorded.",
+        "cost": null,
+        "currency": "EUR",
+        "category": "Electronics / Hardware"
+      },
       {
         "date": "11 Oct 2025",
         "type": "Modification",
