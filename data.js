@@ -822,7 +822,7 @@ const gear = [
     },
     "history": [
       {
-        "date": "Nov 2026",
+        "date": "27 Nov 2026",
         "type": "Modification",
         "title": "Lollar P-90 conversion completed",
         "description": "Installed two Lollar P-90 pickups, a replacement black scratchplate, four 500kΩ potentiometers and a 3-way toggle switch. Restrung with D’Addario NYXL 10s. Pickup and scratchplate expenditure is already included in the recorded modification total; additional component costs are not yet recorded.",
