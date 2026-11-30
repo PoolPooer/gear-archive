@@ -874,6 +874,10 @@ const gear = [
   {
     "src": "assets/images/melody-maker-1964/gallery/bridge-knob-change.jpeg",
     "caption": "Vintage Leo Quan Badass bridge and OAI D10 Dwyer II control knobs fitted in 2025"
+  },
+  {
+    "src": "assets/images/melody-maker-1964/gallery/p90-change.jpeg",
+    "caption": "Completed Lollar P-90 conversion with replacement black scratchplate and upgraded electronics — 27 November 2026"
   }
 ]
 
